@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS public.orders (
+    id BIGINT PRIMARY KEY,
+    order_number VARCHAR(80) NOT NULL UNIQUE
+);
